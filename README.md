@@ -2,7 +2,7 @@
 
 ## Systems Programming & Security.
 
-Aspiring cybersecurity and Rust systems engineer focused on internals, memory safety, and auditing open-source infrastructure.
+Aspiring Cybersecurity and Rust systems engineer focused on internals, memory safety, and auditing open-source infrastructure.
 
 > **Rust & C/C++ Systems**  
 > Low-level tooling, networking, concurrency, and Linux internals without unnecessary abstractions.
