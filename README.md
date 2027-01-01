@@ -5,7 +5,7 @@
 Aspiring Cybersecurity and Rust systems engineer focused on internals, memory safety, and auditing open-source infrastructure.
 
 > **Rust & C/C++ Systems**  
-> Low-level tooling, networking, concurrency, and Linux internals without unnecessary abstractions.
+> Low-level tooling, Networking, Concurrency, and Linux internals without unnecessary abstractions.
 >
 > **Cybersecurity**  
 > Code auditing, HTTP/proxy trust boundaries, parser hardening, fuzzing, and vulnerability research.
